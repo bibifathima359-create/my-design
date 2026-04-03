@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        body { margin: 0; padding: 0; background: #1a1a2e; font-family: 'Arial', sans-serif; }
+        .container { width: 1080px; height: 1080px; margin: 0 auto; position: relative; }
+        .header { position: absolute; top: 60px; left: 60px; right: 60px; text-align: center; color: white; }
+        .header h1 { font-size: 52px; margin: 0; }
+        .header p { font-size: 24px; margin: 10px 0 0; opacity: 0.8; }
+        .grid { position: absolute; top: 280px; left: 60px; right: 60px; bottom: 100px; display: grid; grid-template-columns: 1fr 1fr; gap: 30px; }
+        .card { background: linear-gradient(45deg, #16213e, #0f3460); border-radius: 20px; padding: 30px; color: white; position: relative; overflow: hidden; }
+        .card::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 4px; background: linear-gradient(90deg, #ff6b6b, #4ecdc4); }
+        .card h3 { font-size: 28px; margin: 0 0 15px; }
+        .card p { font-size: 18px; opacity: 0.8; margin: 0; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Recent Work</h1>
+            <p>Check out my latest projects</p>
+        </div>
+        <div class="grid">
+            <div class="card">
+                <h3>Project 1</h3>
+                <p>Delivered in 24h • 5⭐ Review</p>
+            </div>
+            <div class="card">
+                <h3>Project 2</h3>
+                <p>Delivered in 48h • 5⭐ Review</p>
+            </div>
+            <div class="card">
+                <h3>Project 3</h3>
+                <p>Delivered in 24h • 5⭐ Review</p>
+            </div>
+            <div class="card">
+                <h3>Project 4</h3>
+                <p>Delivered in 72h • 5⭐ Review</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
